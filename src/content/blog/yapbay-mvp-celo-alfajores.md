@@ -15,7 +15,7 @@ tags: [development, MVP, celo, roadmap]
 
 March and April have been tremendous months of progress for YapBay. I must say, I am super energized about where this project can go now.
 
-In March, I made **291** commits for LocalSolana. In April, I reached **366** for YapBay. But, most importantly, the code actually builds, lint checks pass -- and it actually works! 
+In March, I made **291** commits for LocalSolana. In April, I reached **366** for YapBay. But, most importantly, the code actually builds, lint checks pass — and it actually works! 
 
 In fact, you can see the MVP in action right now at [app.yapbay.com](https://app.yapbay.com/).
 

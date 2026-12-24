@@ -27,7 +27,7 @@ We do not use the information that we collect for any purpose, however CloudFlar
 
 ### 4. Sharing Your Information
 
-We share your Device Information with third parties to help us use your Device Information, as described above. For example, we use Google Analytics to help us understand how our customers use the site -- you can read more about how Google uses your Personal Information here: [https://www.google.com/intl/en/policies/privacy/](https://www.google.com/intl/en/policies/privacy/) . You can also opt-out of Google Analytics here: [https://tools.google.com/dlpage/gaoptout](https://tools.google.com/dlpage/gaoptout) .
+We share your Device Information with third parties to help us use your Device Information, as described above. For example, we use Google Analytics to help us understand how our customers use the site — you can read more about how Google uses your Personal Information here: [https://www.google.com/intl/en/policies/privacy/](https://www.google.com/intl/en/policies/privacy/) . You can also opt-out of Google Analytics here: [https://tools.google.com/dlpage/gaoptout](https://tools.google.com/dlpage/gaoptout) .
 
 Additionally, we may also share your information to comply with applicable laws and regulations, to respond to a subpoena, search warrant, or other lawful requests for information we receive, or to otherwise protect our rights. That said, we will actively resist all such attempts and plan to establish a warrant canary on-chain in the coming days.
 
