@@ -66,8 +66,8 @@ importers:
         specifier: ^2.6.12
         version: 2.6.12
       '@fontsource-variable/red-hat-text':
-        specifier: ^5.3.1
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.0
       '@tailwindcss/typography':
         specifier: ^0.5.20
         version: 0.5.20(tailwindcss@3.4.19(yaml@2.9.1))
@@ -433,8 +433,8 @@ packages:
   '@emnapi/wasi-threads@2.2.0':
     resolution: {integrity: sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw==}
 
-  '@fontsource-variable/red-hat-text@5.3.1':
-    resolution: {integrity: sha512-FoeDBX6ocPCzMiUT+19YrfipfNbDw/xLKDYiDi0n7hmBPTvGP3muqm8t5nY4zMVTPMFB3G1w/wrR00d2LUNdCA==}
+  '@fontsource-variable/red-hat-text@6.0.0':
+    resolution: {integrity: sha512-lApmXzijI55m6rD+oix22ikyaFFFInsc3JF00NZIaHpb1riLNQn/iCIB6U3jCTQZUzxpc+MoNx++5aItfm/HPw==}
 
   '@iconify-json/bx@1.2.3':
     resolution: {integrity: sha512-ihvX+2d688otgW7MAvUEdKVln+fZ28BJTlygazKUU/+RCODWT+2KObjAHe8+KPs4VhC8V6Tgoy1qrX0Myn/upA==}
@@ -2832,7 +2832,7 @@ snapshots:
     dependencies:
       tslib: 2.9.1
 
-  '@fontsource-variable/red-hat-text@5.3.1': {}
+  '@fontsource-variable/red-hat-text@6.0.0': {}
 
   '@iconify-json/bx@1.2.3':
     dependencies:
