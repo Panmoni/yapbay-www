@@ -15,15 +15,15 @@ import heroImage from "@assets/hero-screenshot.png";
   <div class="overflow-x-clip">
     <Container>
       <main class="grid lg:grid-cols-5 place-items-center relative mt-8">
-        <div class="absolute w-96 h-96 blur-2xl -z-10 bg-gradient-radial from-primary-500 right-0 top-0"></div>
-        <div class="absolute w-96 h-96 blur-2xl -z-10 bg-gradient-radial from-secondary-300 right-56 top-10"></div>
+        <div class="absolute w-96 h-96 blur-2xl -z-10 bg-radial/srgb from-primary-500 right-0 top-0"></div>
+        <div class="absolute w-96 h-96 blur-2xl -z-10 bg-radial/srgb from-secondary-300 right-56 top-10"></div>
 
         <div class="max-w-sm md:max-w-max lg:col-span-2">
           <Badge color="secondary">WEB3 P2P REMITTANCES</Badge>
-          <h1 class="text-3xl lg:text-4xl xl:text-6xl font-bold lg:tracking-tight xl:tracking-tighter [text-wrap:balance] text-center lg:text-start mt-4">
+          <h1 class="text-3xl lg:text-4xl xl:text-6xl font-bold lg:tracking-tight xl:tracking-tighter text-balance text-center lg:text-start mt-4">
             Monetary Freedom<br class="hidden md:block" /> for Every Human
           </h1>
-          <p class="text-lg mt-4 max-w-lg text-neutral-600 [text-wrap:balance] text-center lg:text-start">
+          <p class="text-lg mt-4 max-w-lg text-neutral-600 text-balance text-center lg:text-start">
             A world where everyone can use and create money as they see fit, participate in the global economy on their own terms -- no KYC, no limits, no middlemen.
           </p>
           <div class="mt-6 flex flex-col sm:flex-row sm:justify-center lg:justify-start gap-3">
@@ -93,7 +93,7 @@ import heroImage from "@assets/hero-screenshot.png";
         <h2 class="text-4xl lg:text-5xl font-bold lg:tracking-tight mt-4">
           Built on Solana
         </h2>
-        <p class="text-lg text-neutral-600 mt-4 [text-wrap:pretty]">
+        <p class="text-lg text-neutral-600 mt-4 text-pretty">
           Fast, cheap, and energy-efficient -- Solana processes thousands of transactions per second for fractions of a cent. The perfect backbone for P2P remittances.
         </p>
       </div>
@@ -123,7 +123,7 @@ import heroImage from "@assets/hero-screenshot.png";
         <h2 class="text-4xl lg:text-5xl font-bold lg:tracking-tight mt-4">
           How YapBay Works
         </h2>
-        <p class="text-lg text-neutral-600 mt-4 [text-wrap:pretty]">
+        <p class="text-lg text-neutral-600 mt-4 text-pretty">
           Chain two P2P trade offers into one fiat-in, fiat-out transaction. USDC as the transport layer means recipients get local fiat -- no crypto knowledge required.
         </p>
       </div>
@@ -132,10 +132,10 @@ import heroImage from "@assets/hero-screenshot.png";
         <div class="grid place-items-center">
           <div class="max-w-lg">
             <Badge color="primary" class="-ml-px">Trustless Escrow</Badge>
-            <h3 class="text-2xl font-medium mt-4 [text-wrap:balance]">
+            <h3 class="text-2xl font-medium mt-4 text-balance">
               Smart Contract Security
             </h3>
-            <p class="mt-4 text-neutral-600 [text-wrap:balance]">
+            <p class="mt-4 text-neutral-600 text-balance">
               Sequential escrow built on Solana ensures every step of your transaction is secure. No trust between parties needed -- the code enforces the rules.
             </p>
             <ul class="grid mt-6 text-left gap-y-4">
@@ -163,10 +163,10 @@ import heroImage from "@assets/hero-screenshot.png";
         <div class="grid place-items-center">
           <div class="max-w-lg">
             <Badge color="secondary" class="-ml-px">Combo Remittances</Badge>
-            <h3 class="text-2xl font-medium mt-4 [text-wrap:balance]">
+            <h3 class="text-2xl font-medium mt-4 text-balance">
               More Than Just Money
             </h3>
-            <p class="mt-4 text-neutral-600 [text-wrap:balance]">
+            <p class="mt-4 text-neutral-600 text-balance">
               Recipients in underserved areas often lack access to basic goods. Combo remittances let senders buy groceries, medicine, and essentials -- delivered locally.
             </p>
             <ul class="grid mt-6 text-left gap-y-4">
@@ -203,24 +203,24 @@ import heroImage from "@assets/hero-screenshot.png";
         <h2 class="text-4xl lg:text-5xl font-bold lg:tracking-tight mt-4">
           Built by Real People
         </h2>
-        <p class="text-lg text-neutral-600 mt-4 [text-wrap:pretty]">
+        <p class="text-lg text-neutral-600 mt-4 text-pretty">
           We've spent years in the field -- onboarding people to crypto, running remittances pilots, and learning what works.
         </p>
       </div>
       <div class="grid md:grid-cols-3 gap-8 mt-12 max-w-3xl mx-auto">
-        <div class="bg-white rounded-xl p-6 text-center shadow-sm">
+        <div class="bg-white rounded-xl p-6 text-center shadow-xs">
           <div class="w-16 h-16 rounded-full bg-primary-100 mx-auto flex items-center justify-center text-2xl font-bold text-primary-600">GD</div>
           <h3 class="font-bold text-lg mt-4">George Donnelly</h3>
           <p class="text-primary-600 text-sm">CTO -- Founder</p>
           <p class="text-neutral-500 text-sm mt-2">Builder. Bitcoin since 2013. Solidity + Rust.</p>
         </div>
-        <div class="bg-white rounded-xl p-6 text-center shadow-sm">
+        <div class="bg-white rounded-xl p-6 text-center shadow-xs">
           <div class="w-16 h-16 rounded-full bg-secondary-300 mx-auto flex items-center justify-center text-2xl font-bold text-secondary-600">ET</div>
           <h3 class="font-bold text-lg mt-4">Easytrend</h3>
           <p class="text-secondary-600 text-sm">Community -- Co-Founder</p>
           <p class="text-neutral-500 text-sm mt-2">Latin America fieldwork lead. Onboarded ~10,000 people.</p>
         </div>
-        <div class="bg-white rounded-xl p-6 text-center shadow-sm">
+        <div class="bg-white rounded-xl p-6 text-center shadow-xs">
           <div class="w-16 h-16 rounded-full bg-primary-100 mx-auto flex items-center justify-center text-2xl font-bold text-primary-600">JG</div>
           <h3 class="font-bold text-lg mt-4">Jorge Gallo</h3>
           <p class="text-primary-600 text-sm">COO -- Co-Founder</p>
@@ -231,7 +231,7 @@ import heroImage from "@assets/hero-screenshot.png";
   </div>
 
   <!-- CTA -->
-  <div class="bg-gradient-to-bl from-primary-900 to-primary-700 p-8 md:px-20 md:py-20 flex flex-col items-center text-center">
+  <div class="bg-linear-to-bl from-primary-900 to-primary-700 p-8 md:px-20 md:py-20 flex flex-col items-center text-center">
     <h2 class="text-white text-4xl md:text-6xl tracking-tight">
       Be Part of It
     </h2>
