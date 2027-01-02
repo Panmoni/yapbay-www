@@ -31,14 +31,14 @@ export type Plan = {
 <div>
   <div
     class:list={[
-      "flex flex-col w-full order-first lg:order-none border py-5 px-6 relative rounded-lg",
+      "flex flex-col w-full order-first lg:order-0 border py-5 px-6 relative rounded-lg",
       plan.popular
         ? "  border-orange-500 shadow-lg shadow-orange-50"
-        : " border-neutral-200 shadow-sm",
+        : " border-neutral-200 shadow-xs",
     ]}>
     {
       plan.popular && (
-        <span class="inline-flex absolute px-3 py-1 text-xs -top-3 left-1/2 -translate-x-1/2 font-medium rounded-full bg-gradient-to-r from-red-500 to-orange-500 text-white ">
+        <span class="inline-flex absolute px-3 py-1 text-xs -top-3 left-1/2 -translate-x-1/2 font-medium rounded-full bg-linear-to-r from-red-500 to-orange-500 text-white ">
           Popular
         </span>
       )

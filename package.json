@@ -22,7 +22,6 @@
 		"@astrojs/check": "^0.9.12",
 		"@astrojs/mdx": "^8.2.1",
 		"@astrojs/sitemap": "^3.7.8",
-		"@astrojs/tailwind": "^6.0.2",
 		"@iconify-json/bx": "^1.2.3",
 		"@iconify-json/fluent": "^1.2.63",
 		"@iconify-json/ph": "^1.2.2",
@@ -32,6 +31,7 @@
 		"astro-icon": "^1.2.0",
 		"astro-navbar": "^2.4.0",
 		"astro-seo": "^1.2.0",
+		"@tailwindcss/vite": "^4.3.5",
 		"tailwindcss": "^4.3.5",
 		"typescript": "^6.0.3",
 		"zod": "^4.6.7"
@@ -41,7 +41,7 @@
 		"@fontsource-variable/red-hat-text": "^6.0.0",
 		"@tailwindcss/typography": "^0.5.20",
 		"husky": "^9.1.7",
-		"lint-staged": "^16.4.0",
+		"lint-staged": "^17.7.1",
 		"sharp": "^0.35.6",
 		"ultracite": "^8.4.2"
 	},
