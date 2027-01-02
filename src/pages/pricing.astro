@@ -76,7 +76,7 @@ const plans: Plan[] = [
       </Fragment>
     </Sectionhead>
 
-    <div class="grid md:grid-cols-3 gap-10 mx-auto max-w-screen-lg mt-12">
+    <div class="grid md:grid-cols-3 gap-10 mx-auto max-w-(--breakpoint-lg) mt-12">
       {plans.map((item) => <PricingComponent plan={item} />)}
     </div>
     <ComparePricing />

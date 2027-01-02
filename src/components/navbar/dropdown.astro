@@ -16,7 +16,7 @@ const { title, lastItem, children } = Astro.props;
 <li class="relative z-50 isolate">
   <NavDropdown class="group">
     <button
-      class="flex items-center gap-1 text-sm w-full lg:w-auto transition lg:px-3 py-2 text-neutral-600 hover:text-primary-600 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-primary-600 focus-visible:outline-none focus-visible:shadow-outline-primary rounded-full">
+      class="flex items-center gap-1 text-sm w-full lg:w-auto transition lg:px-3 py-2 text-neutral-600 hover:text-primary-600 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-primary-600 focus-visible:outline-hidden focus-visible:shadow-outline-primary rounded-full">
       <span>{title}</span>
       <svg
         xmlns="http://www.w3.org/2000/svg"
@@ -40,12 +40,12 @@ const { title, lastItem, children } = Astro.props;
             : "lg:left-0 origin-top-left",
         ]}>
         <div
-          class="px-3 lg:py-2 lg:bg-neutral-100 lg:rounded-md lg:shadow lg:border flex flex-col">
+          class="px-3 lg:py-2 lg:bg-neutral-100 lg:rounded-md lg:shadow-sm lg:border flex flex-col">
           {
             children.map((item) => (
               <a
                 href={item.path}
-                class="py-1  text-sm text-neutral-600 hover:text-primary-600 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-primary-600 focus-visible:outline-none focus-visible:shadow-outline-primary rounded">
+                class="py-1  text-sm text-neutral-600 hover:text-primary-600 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-primary-600 focus-visible:outline-hidden focus-visible:shadow-outline-primary rounded-sm">
                 {item.title}
               </a>
             ))
